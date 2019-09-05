@@ -18,8 +18,82 @@ There’s also research about how playing Wii affects well-being in the elderly.
 
 However, our project will focus on resolving the loneliness of the elderly who are living alone, and how we could strengthen social connections between the elderly and the world. 
 
+## SCORE analysis 
+Strength: 
+* Within the team: 
+Experiences with UI/UX design concept and principle
+We have gained knowledge about design concepts and principles through courses at the university. 
+Familiar with various prototype tools
+We have used tools like Marvel, Sketch, etc to create interactive prototypes. 
+Variable in the skills set 
+Our team includes designers, programmers so we have skills in different fields so each of us can focus on a specific task and co-operate with each other when needed. 
+Committed work ethic 
+We are willing to put extra time and effort to provide a high-quality product.
+Communicative 
+We are listening to each other as well as provide advises for each other. In addition, also discuss with each other to bring out the most effective solution for a problem.
+Team-focused 
+We concentrate on working as a team rather than doing work individually and combine together. Each of us takes responsibility for advancing the team’s goals and objectives.
+Self-motivation 
+
+Around project concept:
+Various online research documents
+Various professional research online has been conducted into the elderly’s problem so that we have many resources available for us to do our research into the problem space. 
+The percentage of loneliness elderly is high  
+Close to 50 percent of seniors living at home report being lonely, compared with around ten percent in the general population (M, Harrington 2017).
+The aging population is increasing 
+In 2017, there were 3.8 million Australians aged 65 and over (comprising 15% of the total population) and it is expected to continue to grow. (Aihw 2018)
 
 
 
 
 
+
+Challenges: 
+Within the team: 
+Language Barrier 
+We are all come from different countries and speak different languages which can cause misunderstandings with each other ideas and opinions sometimes. 
+Different timetables 
+We all have different timetables so it’s hard for us to find a common free time to meet-up and discuss together. 
+The workload from different courses 
+The other assignments and works can consume a lot of time, which leads to a smaller amount of time to work on our prototype and the efficiency also can be affected. 
+ Talent differences 
+Each team member has different talent so at some points their contribution will domite others which can cause conflict between team members. 
+
+Around project concept:
+Lack of expert knowledge about target audiences  
+Our team does not really have much information about the elderly such as hobbies, habits or even some sickness that they may have. 
+Lack of technical knowledge 
+New technologies during the implementation phase can be a challenge for us to spend time to learn and apply to our prototype 
+Limited accessibility to prototype tools functions   
+If we want to create a good and functional prototype we may need to pay for prototype tools instead of just using the basic one with basic function, the free version sometimes may not has enough function for us to make our prototype.
+Difficulty in finding testers 
+It is hard for us to find testers for our prototype, probably remote testing is required to test the prototype 
+
+Options: 
+Opportunity: 
+Breaking social connection barriers between grandparents and grandchildren. 
+Changes in attitude and lifestyle of the young generation toward the elderly 
+Prove that music can also bring people together 
+Improve the mental health of the elderly 
+By connecting people together we can solve the loneliness for the elderly and help improve their mental health. 
+Launch the product to market
+We can try to create a fully functional product and bring it to the real market. 
+Learning new knowledge  and improve personal skills 
+During the implementation process, we can learn more skills and improve our knowledge.
+
+Risks: 
+Cost for implementing the real product 
+If we try to build the real product at the end, the cost of material to build the product would be a considerable problem for us
+The key system may not compatible with elderly (adjust)
+The modern interface of the system may not be usable for elderly 
+The workload from other courses may lead to incompletion of the product at the end of this semester.
+Smartphone 
+If some elderly can use a smartphone then they can actually do all the functions that our product could do in an easier way.
+
+Responses:  
+Responses: Feedback from users after using our product
+Can be positive feedback as well as negative feedback 
+People do not like the music that others send to them 
+The music can annoy other people around 
+Music helps them and their children get closer with each other
+Returns: Increase of awareness of values of the family, improve social connection  
