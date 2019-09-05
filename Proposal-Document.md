@@ -17,6 +17,26 @@ Furthermore, within 16% of the elderly, a quarter of them (25%) lived alone. And
 There’s also research about how playing Wii affects well-being in the elderly. It’s interesting the result of the elderly playing Wii with a partner could improve social connection and enjoyment and increase the positive mood. Refer to this idea, we would like to consider it in our future design. 
 
 However, our project will focus on resolving the loneliness of the elderly who are living alone, and how we could strengthen social connections between the elderly and the world. 
+## Plan of work 
+### Initial Requirements & Design (Week 8)
+In terms of connecting between the elderly and society or children, a mobile application is a way that our team focusing on. Our team has to consider how the elderly are able to connect to the society or children by using a mobile application, what kind of functionality will include in the mobile application that can connect to each other, why the elderly need to use our design instead of other design, etc.
+### Goals
+For the goals, our team considers that observation, user testing and interview to be our evaluation for the design. Those approaches can aim and consolidate our final goal. However, different approaches can help us to find different feedback from the audience. Our team will attempt to use all of the approaches which compare the best approach to get the result in Week 10. In weeks 11 and 12, the second evaluation will choose the best approach to get feedback from the audience. An alternative way of approach will be used for obtaining other results.
+By observation, collecting data through observing can help the product to understand how the users interact with the product and note down their testing process. There are different views for different target users that our team missed when designing the product. It is able to recognise the problems directly from the users.
+By user testing, performing different tasks for the users to test our product is required. Observers will watch, listen and note down all the users mentioned or suggested during the testing session. After the user testing, our team expects to have great recommendations, perspectives and improvements of the products.
+By the interview, 10-30 participants in the range of participants that our team plans to interview. Voice recording may use if the participants allow. Our team plans several general background questions for the participants. For instance, do you communicate with your elderly, what do you use to communicate with your elderly? Next, open-ended questions about the design of the application, such as what do you think about the design. Lastly, useful feedback can be collected from the participants.
+### How to connect to society or children, friends?
+With regard to application, it provides a recommendation list for the elderly to cue their medical health issues, so that they can feel happier and more socially. Furthermore, the application is able to match others in terms of the same interests. It also recommends the elderly connecting others. This helps the elderly getting more social by matching their interests.
+On the other hand, the application can send message and music to the MusicBox. It will notify both sides of the users to send messages and music if they are not communicating together for a long time. 
+However, the above approaches are ideas. Our team needs to evaluate and get the result to confirm those approaches are reasonable.
+### Why the elderly need to use our design?
+The connection between the elderly and society or children is the aim of the product. To achieve this aim, behavioural and ease of use are major concerns in this product. 
+In Concept A, our team concerns that the elderly may become lonely due to not familiar with social activity or introvert with others. This application helps them to match with common interests music of others. 
+In Concept B, the elderly hope can get a response from their children. The MusicBox is a simple product to help them clicking a button and send care to their children. It is an ease of use product lead to their behavioural which may use this product frequently. The application is also effective and simple for children to receive care from the elderly.
+
+### Prototype & Evaluation (Week 10)
+### Proof-of-concept
+
 
 ## SCORE analysis 
 Strength: 
