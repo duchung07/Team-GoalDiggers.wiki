@@ -21,7 +21,7 @@ However, our project will focus on resolving the loneliness of the elderly who a
 ## SCORE analysis 
 Strength: 
 * Within the team: 
-Experiences with UI/UX design concept and principle
+* * Experiences with UI/UX design concept and principle
 We have gained knowledge about design concepts and principles through courses at the university. 
 Familiar with various prototype tools
 We have used tools like Marvel, Sketch, etc to create interactive prototypes. 
