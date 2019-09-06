@@ -36,6 +36,43 @@ In Concept B, the elderly hope can get a response from their children. The Music
 
 ### Prototype & Evaluation (Week 10)
 ### Proof-of-concept
+![](https://i.imgur.com/EOpqkzm.png)
+
+In the following 4 design phrases, we break down each of the tasks that the team has to be done within 13 weeks. Since the project is a mobile application, all the developers require to have different knowledge of the underlying condition in the following techniques to ensure the project can be completed on schedule:
+* AdobeXD (Digital prototype)
+* Paper prototype (Alterative)
+* C#/C++ (Hardware implementation)
+* React Native/Ionic Native (Mobile application development)
+* UQ Server (Implement at the moment of this course)
+
+Our target audience is the elderly who are living alone and have children, family. Alternatively, every elderly. The worst-case will interview students who are communicating with their elderly. All the following collection of data approaches will be used in this evaluation.
+
+* Interview (Recording required)
+* Observation
+* User testing
+* Evaluation of the result
+
+### Iteration & Evaluation (Week 11 & 12)
+During the iteration and evaluation, our team will consider the time management for each of the following approaches based on whether the method can receive an amount of useful data to improve and evaluate the product.
+
+* Interview (Recording required)
+* Observation
+* User testing
+* Evaluation of the result
+
+### Final Prototype (Week 13)
+At last, our team plans to have a completed physical prototype for either one of the concepts to implement our design. Alternatively, the digital prototype will be used if the digital prototype cannot be implemented and used on schedule. The following lists all the main requirements for the physical prototype at the end of the semester.
+
+* Main requirements for the final prototype
+* Interface design
+* Database
+* App Development (Functionality)
+* Networking 
+* How to connect between the elderly to children or other users?
+* User testing
+* Evaluation
+* Redesign
+  * Make sure it matches to the team goals
 
 
 ## SCORE analysis 
