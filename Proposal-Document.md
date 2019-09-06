@@ -74,6 +74,24 @@ At last, our team plans to have a completed physical prototype for either one of
 * Redesign
   * Make sure it matches to the team goals
 
+## Team 
+Our team has four members working together on this project. 
+### Kelvin
+* Strengths: Front-end design and development, familiar with different digital prototype tools, team-work, positivity and communicative.  
+* Weakness: Server-side programming. 
+* Aspirations & Goals: Throughout this course, I hope to gain and improve my critical design thinking by contributing and implementing the prototype. Moreover, I also want to improve my design skills especially getting better with front-end development and design. Besides that, I hope I can learn some server-side programming skills from co-operating with my teammates in our prototype. Team-work and communication skills could be achieved which are significantly important for my future career. 
+
+### Peter 
+* Strengths: Front-end design and development, basic database management, design professional digital or UX prototype and use of designing prototype tools. Great time management which can complete my work on time.
+* Weakness: Fully program Back-end design.
+* Aspirations & Goals: At the end of this semester, I hope I can improve my quality of building the digital prototype, learn about design thinking and the process of planning and evaluation. This knowledge can put what I have learned into practice when I work in the future. Furthermore, I hope I can learn more about the back-end design programming instead of front-end development. This is my weakness and the most concern knowledge. Through our team, teamwork, technical and communication are the skills I will learn to achieve my future goals.
+
+### Mimi
+* Strengths: Front-end design, UX design, prototype development, user testing, and analyze data.
+* Weakness: Back-end programming.
+* Aspiration & Goals: I’m looking forward to gaining more knowledge about social and mobile computing and develop a professional prototype. Learn how we actually can help to engage social and technology. Able to find out the major aim before designing a product. Moreover, I hope I can learn different skills which I do not have from other members. And most importantly, learn how to engage in a team and contribute as much as I can.
+
+
 
 ## SCORE analysis 
 Strength: 
