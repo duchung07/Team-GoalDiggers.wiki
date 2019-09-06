@@ -169,7 +169,7 @@ Responses:
 * Returns: Increase of awareness of values of the family, improve social connection  
 
 ## Reference
-National Institute on Aging 2019, ‘Social isolation, loneliness in older people pose health risks’,  Social isolation, loneliness in older people pose health risks, retrieved from https://www.nia.nih.gov/news/social-isolation-loneliness-older-people-pose-health-risks
+AARP research 2018, ‘Loneliness and social connections’, A National Survey of Adults 45 and Older, retrieved from https://www.aarp.org/content/dam/aarp/research/surveys_statistics/life-leisure/2018/loneliness-social-connections-2018.doi.10.26419-2Fres.00246.001.pdf
 
 Australian Human Rights Commission 2015, ‘Face the facts: Older Australians’, Education, retrieved from https://www.humanrights.gov.au/our-work/education/face-facts-older-australians
 
@@ -178,4 +178,6 @@ Australian Bureau of Statistics 2017, ‘AGEING POPULATION, 2016’, Census of P
 Michaele Harrington 2017, ‘The Effects of Loneliness and Isolation on the Elderly’, Seniors’ health, retrieved from http://salmandj.uswr.ac.ir/browse.php?a_id=288&sid=1&slc_lang=en
 https://mylumin.org/the-effects-of-loneliness-and-isolation-to-the-elderly/
 https://www.aihw.gov.au/reports/older-people/older-australia-at-a-glance/contents/demographics-of-older-australians/australia-s-changing-age-and-gender-profile
+
+National Institute on Aging 2019, ‘Social isolation, loneliness in older people pose health risks’,  Social isolation, loneliness in older people pose health risks, retrieved from https://www.nia.nih.gov/news/social-isolation-loneliness-older-people-pose-health-risks
 
